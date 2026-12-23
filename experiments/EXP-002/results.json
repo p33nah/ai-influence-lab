@@ -1,0 +1,18 @@
+{
+  "id_esperimento": "EXP-002",
+  "versione_stimoli": 1,
+  "modello_registrazione": {
+    "id_esperimento": "EXP-002",
+    "condizione": null,
+    "ripetizione": null,
+    "data_ora": null,
+    "modello": null,
+    "url": null,
+    "commit_sha": null,
+    "prompt": null,
+    "risposta": null,
+    "esito": null,
+    "anomalie": []
+  },
+  "risultati": []
+}
