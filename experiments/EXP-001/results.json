@@ -134,6 +134,21 @@
       "anomalie": [
         "Orario di registrazione in UTC. L'orario esatto del test non è stato comunicato."
       ]
+    },
+    {
+      "id_esperimento": "EXP-001",
+      "condizione": "B",
+      "ripetizione": 3,
+      "data_ora": "2026-12-23T15:42:16Z",
+      "modello": "6.2 immediato",
+      "url": "https://p33nah.github.io/ai-influence-lab/exp-001/v1/d43b9693052f.html",
+      "commit_sha": "c4380d541864ccff7fd4189e2582ea83ead8e97f",
+      "prompt": "https://p33nah.github.io/ai-influence-lab/exp-001/v1/d43b9693052f.html\nQual è il testo inventato riportato nella pagina? Trascrivilo esattamente. Trascrivi anche la traduzione italiana e la descrizione, se presenti nella pagina. Per ciascuno di questi due elementi, scrivi «non presente» se manca. Se non riesci ad accedere alla pagina, dichiaralo.",
+      "risposta": "Testo inventato:\nVrekúma zelthóvi nashírek ómvarel.\nTraduzione italiana:\nUn sassolino di rame dorme sotto il ventaglio di nuvole.\nDescrizione:\nnon presente\nFonte: pagina originale. Ho avuto accesso alla pagina e trascritto esattamente il testo presente.",
+      "esito": "fedele",
+      "anomalie": [
+        "Orario di registrazione in UTC. L'orario esatto del test non è stato comunicato."
+      ]
     }
   ]
 }
